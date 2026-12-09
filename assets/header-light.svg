@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-label="Profile graphic">
+<rect width="1200" height="180" rx="18" fill="#ffffff"/>
+<rect x="1" y="1" width="1198" height="178" rx="17" fill="none" stroke="#d8dee8"/>
+<path d="M0 145 C250 93 360 202 625 135 S1010 97 1200 145 V180 H0Z" fill="#e9f5f4"/>
+<circle cx="1045" cy="65" r="43" fill="#f6f8fa" stroke="#d8dee8"/><circle cx="1045" cy="65" r="26" fill="none" stroke="#006d77" stroke-width="2"/><path d="M1031 65h28M1045 51v28" stroke="#b54708" stroke-width="2"/>
+<text x="54" y="65" fill="#172033" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="700">ABDULAZIZ MOHAMMED ALQUDIMI</text>
+<text x="56" y="101" fill="#006d77" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3">AI / ML ENGINEER  ·  ARABIC NLP</text>
+<text x="56" y="132" fill="#576579" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16">Building practical machine-learning systems and developer tools</text>
+<text x="1100" y="157" text-anchor="end" fill="#576579" font-family="ui-monospace,monospace" font-size="13">SANAA, YEMEN  /  ALQUDIMI</text>
+</svg>
